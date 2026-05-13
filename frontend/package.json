@@ -2,7 +2,10 @@
   "name": "employee-file-portal-frontend",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://tarunteja118845.github.io/portal",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite --port 5173",
     "build": "vite build",
     "preview": "vite preview",
